@@ -16,3 +16,4 @@ Thumbs.db
 # Test results
 *.log
 test_results/
+__pycache__/
